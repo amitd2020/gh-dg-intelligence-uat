@@ -1,0 +1,10 @@
+{
+  "name": "dg-intelligence-uat",
+  "version": "1.0.0",
+  "description": "DataGardener Intelligence UAT Extension",
+  "mcpServers": {
+    "elasticsearch-company": {
+      "url": "https://mcp.theconnectplus.co/sse"
+    }
+  }
+}
